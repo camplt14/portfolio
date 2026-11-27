@@ -1,8 +1,8 @@
 /* Couleurs du site : change-les ici pour tout le site */
 :root {
-  --principal: #6c4cff;
+  --principal: #e2456b;
   --texte: #222222;
-  --fond: #f7f5ff;
+  --fond: #fff6f8;
 }
 
 * {
